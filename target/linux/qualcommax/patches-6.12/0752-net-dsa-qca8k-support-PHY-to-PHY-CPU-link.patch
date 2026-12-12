@@ -25,7 +25,7 @@ index d162487d5efc..cff22802a423 100644
  			continue;
  
  		of_get_phy_mode(port, &mode);
-@@ -1089,17 +1089,19 @@ qca8k_setup_mac_pwr_sel(struct qca8k_priv *priv)
+@@ -1093,17 +1093,19 @@ qca8k_setup_mac_pwr_sel(struct qca8k_priv *priv)
  
  static int qca8k_find_cpu_port(struct dsa_switch *ds)
  {
